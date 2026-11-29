@@ -10,14 +10,23 @@ argument-hint: "[issue number]"
 Opening a pull request publishes work, so do it only when the person asked.
 Never merge it, approve it, or push to a protected branch.
 
+## Branches
+
+Read the branch names from the **Branches** section of the repository's
+`CLAUDE.md` or `AGENTS.md`. Where none is named, use these defaults:
+
+- **Integration branch:** `dev`, or the repository's default branch when no
+  `dev` branch exists.
+- **Production branch:** `main`.
+
 ## Steps
 
-1. Confirm the branch is a feature branch, not `main`, `dev` or `staging`,
-   and that verification ran (`/healthalyst-sdlc:verify-change`). If it did
-   not, run it first.
-2. Choose the base: `dev` where it exists, otherwise the repository's
-   default branch. A change into `main` only ever comes from `dev`, as its
-   own release pull request.
+1. Confirm the branch is a feature branch, not the integration branch, the
+   production branch or another protected branch, and that verification ran
+   (`/ai-native-sdlc:verify-change`). If it did not, run it first.
+2. Choose the base: the integration branch. A change into the production
+   branch only ever comes from the integration branch, as its own release
+   pull request.
 3. Make sure every new or changed screen has a screenshot committed under
    `docs/screenshots/<change-name>/`. If any is missing, take it first.
 4. Read the repository's pull request template (`.github/PULL_REQUEST_TEMPLATE.md`,
@@ -26,8 +35,8 @@ Never merge it, approve it, or push to a protected branch.
      did not run.
    - **Not checked:** what could not be verified, and why.
    - **Change record:** the `docs/changes/` folder, or "Small fix".
-   - **Personal or health data:** tick only if this change handles such data
-     in a new way, and link the assessment.
+   - **Personal or sensitive data:** tick only if this change handles such
+     data in a new way, and link the assessment.
    - **AI assistance:** tick it; the person confirms they understood the
      change before review.
    - **Manual review:** never tick this box; only a person does, after their
@@ -40,8 +49,8 @@ Never merge it, approve it, or push to a protected branch.
      names one.
 5. Show the title and body. After the person confirms, push the branch with
    `git push -u origin <branch>` and run
-   `gh pr create --base <base> --title "<title>" --body-file <file>`.
+   `gh pr create --base <integration branch> --title "<title>" --body-file <file>`.
    The title follows Conventional Commits, for example
-   `feat(health-schedule): triage and vitals`.
-6. Report the pull request link. Claude review and the checks run on it; a
-   code owner approves and merges.
+   `feat(scheduling): appointment reminders`.
+6. Report the pull request link. Automated review and the checks run on it;
+   a code owner approves and merges.

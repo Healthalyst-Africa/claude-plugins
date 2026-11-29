@@ -1,4 +1,4 @@
-// Decision rules for the HealthAlyst guardrail hooks. Pure functions only, so
+// Decision rules for the ai-native-sdlc guardrail hooks. Pure functions only, so
 // every rule can be tested without Claude Code. Each rule returns null to
 // allow the tool call, or a reason to block it that also tells Claude the
 // approved route.
@@ -158,7 +158,7 @@ function findGitSubcommand(words) {
 
 function evaluatePush(pushArguments, protectedBranches, currentBranch) {
   const pullRequestRoute =
-    "Push a feature branch and open a pull request into dev with /healthalyst-sdlc:open-pull-request.";
+    "Push a feature branch and open a pull request into the integration branch with /ai-native-sdlc:open-pull-request.";
   if (pushArguments.includes("--no-verify")) {
     return "Blocked: --no-verify skips the repository's checks. Fix what the check reports instead.";
   }
@@ -309,7 +309,7 @@ export function evaluateShellCommand(command, context) {
       !TEXT_COMMANDS.has(name) &&
       PRODUCTION_DEPLOY_PATTERNS.some((pattern) => pattern.test(segmentText))
     ) {
-      return "Blocked: production deploys need the release manager's approval. Run /healthalyst-sdlc:prepare-release, then ask the release manager to start the session with HEALTHALYST_RELEASE_APPROVAL set.";
+      return "Blocked: production deploys need the release manager's approval. Run /ai-native-sdlc:prepare-release, then ask the release manager to start the session with AI_NATIVE_SDLC_RELEASE_APPROVAL set.";
     }
   }
   return null;
@@ -318,7 +318,7 @@ export function evaluateShellCommand(command, context) {
 export function readProtectedBranches(environment) {
   const configured =
     environment.CLAUDE_PLUGIN_OPTION_PROTECTED_BRANCHES ??
-    environment.HEALTHALYST_PROTECTED_BRANCHES;
+    environment.AI_NATIVE_SDLC_PROTECTED_BRANCHES;
   if (!configured || configured.trim() === "")
     return DEFAULT_PROTECTED_BRANCHES;
   return configured

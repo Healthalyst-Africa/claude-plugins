@@ -1,13 +1,13 @@
 ---
 name: write-spec
-description: Turn an accepted intent.md into spec.md, the design stage of the HealthAlyst delivery lifecycle, applying the repository's rules and listing conflicts as concerns for a person to decide. Use when a change record has an intent and someone asks for a specification, design, requirements or the next step.
+description: Turn an accepted intent.md into spec.md, the design stage of the AI-native delivery lifecycle, applying the repository's rules and listing conflicts as concerns for a person to decide. Use when a change record has an intent and someone asks for a specification, design, requirements or the next step.
 argument-hint: "[change record folder]"
 ---
 
 # Write a specification
 
 Read the change's `intent.md` and write `spec.md` beside it. The lead
-developer accepts it; changes touching authentication, permissions or patient
+developer accepts it; changes touching authentication, permissions or sensitive
 data also need the owner of that area.
 
 ## Steps
@@ -25,11 +25,11 @@ data also need the owner of that area.
    invented endpoint as existing.
 5. Write `spec.md` from [spec-template.md](spec-template.md).
 6. Under **Concerns**, list every place where the intent conflicts with a
-   rule, is ambiguous, or touches authentication, permissions, patient or
+   rule, is ambiguous, or touches authentication, permissions, sensitive or
    personal data. Name who should decide each one. Do not settle conflicts
    silently.
 7. Tell the person the next step: settle the concerns, accept the
-   specification, then plan in plan mode with `/healthalyst-sdlc:write-plan`.
+   specification, then plan in plan mode with `/ai-native-sdlc:write-plan`.
 
 ## Rules
 

@@ -1,6 +1,6 @@
 ---
 name: verify-change
-description: Prove a change works before calling it done, the test stage of the HealthAlyst delivery lifecycle. Use after implementing anything, before opening a pull request, or when asked to verify, test or check work.
+description: Prove a change works before calling it done, the test stage of the AI-native delivery lifecycle. Use after implementing anything, before opening a pull request, or when asked to verify, test or check work.
 ---
 
 # Verify a change

@@ -25,7 +25,7 @@ if (typeof command === "string" && command.trim() !== "") {
   const reason = evaluateShellCommand(command, {
     protectedBranches: readProtectedBranches(process.env),
     currentBranch: readCurrentBranch(hookInput.cwd || process.cwd()),
-    releaseApproved: Boolean(process.env.HEALTHALYST_RELEASE_APPROVAL),
+    releaseApproved: Boolean(process.env.AI_NATIVE_SDLC_RELEASE_APPROVAL),
   });
   if (reason) blockToolCall(reason);
 }

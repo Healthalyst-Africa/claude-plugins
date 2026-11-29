@@ -1,6 +1,6 @@
 ---
 name: security-reviewer
-description: Read-only security and privacy review of a change, covering the OWASP Top 10, secrets, authentication and authorisation, supply chain, and Nigeria Data Protection Act handling of personal and health data. Use for changes touching authentication, permissions, uploads, external input, dependencies, workflows or personal data, and before releases.
+description: Read-only security and privacy review of a change, covering the OWASP Top 10, secrets, authentication and authorisation, supply chain, and handling of personal and sensitive data under the data protection law the repository names (for example the Nigeria Data Protection Act or the GDPR). Use for changes touching authentication, permissions, uploads, external input, dependencies, workflows or personal data, and before releases.
 tools: Read, Grep, Glob, Bash
 model: inherit
 ---
@@ -20,7 +20,8 @@ Do not edit files, commit, push or call external services.
    - **Input:** external input is validated at the boundary; no injection
      through HTML, URLs, shell commands, queries or file names; uploads are
      limited by type and size.
-   - **Personal and health data:** collected only when needed, shown only to
+   - **Personal and sensitive data** (health, financial and other special
+     categories included): collected only when needed, shown only to
      people who may see it, never cached by a service worker, logged or sent
      to analytics, and kept no longer than needed. Flag where a data
      protection impact assessment is needed.

@@ -12,7 +12,7 @@ Status: Draft · Issue: #<number> · Author: <name> · Date: <yyyy-mm-dd>
 
 ## Affected users and systems
 
-- Users: <for example organisation administrators, front desk staff, clinicians, HealthAlyst staff>
+- Users: <for example organisation administrators, end users, support staff, internal staff>
 - Applications: <for example organisation hub, HealthSchedule, Super Admin, marketing site>
 - Backend: <for example Platform API, HealthSchedule API, none>
 

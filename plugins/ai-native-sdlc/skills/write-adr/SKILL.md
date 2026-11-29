@@ -1,6 +1,6 @@
 ---
 name: write-adr
-description: Record a significant architecture or engineering decision as an architecture decision record in docs/adrs, using MADR 4.0 sections. Use when a decision is hard to reverse, affects several packages, adds a dependency or vendor, touches personal or health data, or when asked to "write an ADR" or "record this decision".
+description: Record a significant architecture or engineering decision as an architecture decision record in docs/adrs, using MADR 4.0 sections. Use when a decision is hard to reverse, affects several packages, adds a dependency or vendor, touches personal or sensitive data, or when asked to "write an ADR" or "record this decision".
 argument-hint: "[decision to record]"
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: write-plan
-description: Write plan.md before any code is written, the build-planning stage of the HealthAlyst delivery lifecycle. Use in plan mode when a specification is accepted, or when someone asks to plan an implementation, a feature or a substantial fix.
+description: Write plan.md before any code is written, the build-planning stage of the AI-native delivery lifecycle. Use in plan mode when a specification is accepted, or when someone asks to plan an implementation, a feature or a substantial fix.
 argument-hint: "[change record folder or issue]"
 ---
 

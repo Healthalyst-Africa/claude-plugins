@@ -1,6 +1,6 @@
 ---
 name: write-intent
-description: Capture a new idea, request, bug pattern or incident as intent.md, the first stage of the HealthAlyst delivery lifecycle. Use when someone describes a feature, problem or change they want and no change record exists for it yet, or asks to "write an intent", "capture this idea" or "start a change".
+description: Capture a new idea, request, bug pattern or incident as intent.md, the first stage of the AI-native delivery lifecycle. Use when someone describes a feature, problem or change they want and no change record exists for it yet, or asks to "write an intent", "capture this idea" or "start a change".
 argument-hint: "[idea, issue link or incident]"
 ---
 
@@ -30,12 +30,12 @@ originator's own words. It is a proto-specification, not a design.
    rename the folder when the issue exists.
 6. Tell the person the next step: the product owner accepts the intent by
    merging it or changing its status to `Accepted`, then
-   `/healthalyst-sdlc:write-spec`.
+   `/ai-native-sdlc:write-spec`.
 
 ## Rules
 
-- Never write patient records, personal details, credentials or tokens into
+- Never write personal or sensitive records, credentials or tokens into
   the intent or the issue. Describe data by type ("appointment times"), never
   by content.
-- Mark anything that touches personal or health data in **Constraints**; the
+- Mark anything that touches personal or sensitive data in **Constraints**; the
   specification must then consider a data protection impact assessment.

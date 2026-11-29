@@ -1,8 +1,8 @@
 {
-  "name": "healthalyst-claude-plugins",
+  "name": "ai-native-claude-plugins",
   "version": "1.0.0",
   "private": true,
-  "description": "HealthAlyst's Claude Code plugin marketplace.",
+  "description": "A Claude Code plugin marketplace for an AI-native software delivery lifecycle.",
   "license": "MIT",
   "type": "module",
   "engines": {
