@@ -9,7 +9,7 @@ ended.>
 
 ## Impact
 
-<Who was affected and how. Whether personal or health data was involved and,
+<Who was affected and how. Whether personal or sensitive data was involved and,
 if so, when the data protection lead was told.>
 
 ## Timeline

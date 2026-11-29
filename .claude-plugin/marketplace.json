@@ -1,17 +1,17 @@
 {
-  "name": "healthalyst",
+  "name": "ai-native-plugins",
   "owner": {
     "name": "HealthAlyst Africa",
     "url": "https://github.com/Healthalyst-Africa"
   },
   "metadata": {
-    "description": "Claude Code plugins maintained by HealthAlyst Africa for its own repositories."
+    "description": "Claude Code plugins for an AI-native software delivery lifecycle, usable by any repository."
   },
   "plugins": [
     {
-      "name": "healthalyst-sdlc",
-      "source": "./plugins/healthalyst-sdlc",
-      "description": "HealthAlyst's AI-native delivery lifecycle: lifecycle skills, a verifier, a security reviewer and guardrail hooks.",
+      "name": "ai-native-sdlc",
+      "source": "./plugins/ai-native-sdlc",
+      "description": "An AI-native delivery lifecycle: lifecycle skills, a verifier, a security reviewer and guardrail hooks.",
       "category": "development"
     }
   ]

@@ -11,10 +11,13 @@ never a person.
 
 ## Steps
 
-1. If personal or health data may have been exposed, stop and tell the
-   person first: the organisation's incident response guide applies and a
-   breach must be reported to the Nigeria Data Protection Commission within
-   72 hours of discovery. Do not delay that for this review.
+1. If personal or sensitive data may have been exposed, stop and tell the
+   person first: the organisation's incident response guide applies, and the
+   data protection law named in the repository's `AGENTS.md` may require
+   reporting the breach to a regulator within a fixed time (for example 72
+   hours under the Nigeria Data Protection Act or the GDPR). If no law is
+   named, say that the reporting duty must be checked now. Do not delay that
+   for this review.
 2. Gather facts: the issue (`gh issue view $ARGUMENTS`), failing runs
    (`gh run view <id> --log-failed`), the commits and releases involved, and
    what people observed. Read `docs/incidents/` for similar past reviews.
@@ -32,12 +35,12 @@ never a person.
    - a lint rule or hook, if it must never happen again;
    - an eval in `evals/tasks/`, if it concerns how Claude works.
 6. If the fix is small and clear, make it with a failing test first. If it
-   needs design, write an intent with `/healthalyst-sdlc:write-intent` and
+   needs design, write an intent with `/ai-native-sdlc:write-intent` and
    stop there.
 7. Report the cause, the review file, what now catches it and the next step.
 
 ## Rules
 
-- Never put patient records, personal details, credentials or tokens in a
+- Never put personal or sensitive records, credentials or tokens in a
   review, issue or test. Describe data by type, not content.
 - Keep timestamps in the 12-hour form the team uses, with the time zone.

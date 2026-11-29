@@ -8,7 +8,7 @@ import {
   isSensitiveFile,
   readProtectedBranches,
   splitShellCommand,
-} from "../plugins/healthalyst-sdlc/hooks/hook-rules.mjs";
+} from "../plugins/ai-native-sdlc/hooks/hook-rules.mjs";
 
 const onFeatureBranch = {
   currentBranch: "feat/triage",
@@ -212,7 +212,7 @@ describe("readProtectedBranches", () => {
       ["main", "release"],
     );
     assert.deepEqual(
-      readProtectedBranches({ HEALTHALYST_PROTECTED_BRANCHES: "main" }),
+      readProtectedBranches({ AI_NATIVE_SDLC_PROTECTED_BRANCHES: "main" }),
       ["main"],
     );
     assert.deepEqual(readProtectedBranches({}), DEFAULT_PROTECTED_BRANCHES);
