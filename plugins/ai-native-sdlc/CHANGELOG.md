@@ -32,6 +32,15 @@ user. See "Moving from healthalyst-sdlc" in the README.
 - Skills, templates and agents speak of personal or sensitive data instead
   of patient or health data, so they fit any domain.
 
+## [1.0.1] - 2026-11-27
+
+### Changed
+
+- `open-pull-request` leaves the pull request template's **Manual review**
+  box unticked for the person, writes Claude's self-review findings under it,
+  and explains that the Claude review check fails until a person reviews
+  while the repository has no Anthropic API key.
+
 ## [1.0.0] - 2026-11-26
 
 ### Added
