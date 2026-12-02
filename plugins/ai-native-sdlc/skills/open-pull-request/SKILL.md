@@ -27,8 +27,10 @@ Read the branch names from the **Branches** section of the repository's
 2. Choose the base: the integration branch. A change into the production
    branch only ever comes from the integration branch, as its own release
    pull request.
-3. Make sure every new or changed screen has a screenshot committed under
-   `docs/screenshots/<change-name>/`. If any is missing, take it first.
+3. Make sure every new or changed screen has a screenshot at desktop and
+   mobile widths, saved where the **Screenshots** section of `CLAUDE.md`
+   says. If any is missing, take it first. Never commit screenshots unless
+   the repository says to.
 4. Read the repository's pull request template (`.github/PULL_REQUEST_TEMPLATE.md`,
    or the organisation default) and fill every section from the real work:
    - **Checks run:** the result lines from verification, never a check that
@@ -39,12 +41,11 @@ Read the branch names from the **Branches** section of the repository's
      data in a new way, and link the assessment.
    - **AI assistance:** tick it; the person confirms they understood the
      change before review.
-   - **Manual review:** never tick this box; only a person does, after their
-     own review. Write the verifier's and security reviewer's findings under
-     it, labelled "Claude's self-review", so the person can check them. Until
-     the repository has an Anthropic API key, the Claude review check fails
-     until the person ticks the box or someone else approves; say so when
-     reporting the link.
+   - **Screenshots:** "Posted to Slack" when step 6 posts them, otherwise
+     what the template asks, or "No screen changes".
+   - **Manual review**, if the template has it: never tick the box; only a
+     person does, after their own review. Write the verifier's and security
+     reviewer's findings under it, labelled "Claude's self-review".
    - Link the issue with `Closes #<number>` when `$ARGUMENTS` or the branch
      names one.
 5. Show the title and body. After the person confirms, push the branch with
@@ -52,5 +53,14 @@ Read the branch names from the **Branches** section of the repository's
    `gh pr create --base <integration branch> --title "<title>" --body-file <file>`.
    The title follows Conventional Commits, for example
    `feat(scheduling): appointment reminders`.
-6. Report the pull request link. Automated review and the checks run on it;
-   a code owner approves and merges.
+6. If the **Screenshots** section of `CLAUDE.md` names a Slack channel and a
+   Slack connector is available, post the screenshots there once the pull
+   request is open: upload each image to that channel, with one short
+   message written for people who are not technical. Say what changed for
+   the people who use it, on which screen or page, and link the pull
+   request. No code, file names, branch names or jargon, and never a real
+   person's details. Then delete the local copies. Without a connector,
+   leave the files where they are and tell the person, so they can post
+   them.
+7. Report the pull request link and where the screenshots went. The checks
+   run on it; the person merges.

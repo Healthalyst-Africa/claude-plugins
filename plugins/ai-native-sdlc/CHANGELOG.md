@@ -5,6 +5,19 @@ before 2.0.0). The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the plugin uses
 [Semantic Versioning](https://semver.org/).
 
+## [2.1.0] - 2026-12-02
+
+### Changed
+
+- `open-pull-request` saves screenshots where the repository's `CLAUDE.md`
+  **Screenshots** section says, and never commits them unless the repository
+  says to. When that section names a Slack channel and a Slack connector is
+  available, it posts the screenshots there for stakeholders with a
+  plain-English message and the pull request link, then deletes the local
+  copies.
+- `open-pull-request` treats a template's **Manual review** section as
+  optional, and no longer assumes a code owner approves.
+
 ## [2.0.0] - 2026-11-29
 
 The lifecycle is a general AI-native SDLC, inspired by Anthropic's AI-native
