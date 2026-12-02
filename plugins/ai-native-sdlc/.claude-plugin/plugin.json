@@ -1,6 +1,6 @@
 {
   "name": "ai-native-sdlc",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "An AI-native software delivery lifecycle for Claude Code, inspired by Anthropic's AI-native SDLC playbook: skills for intent, specification, plan, verification, decisions, pull requests, releases and incident reviews; a verifier and a security reviewer; and guardrail hooks that keep secrets unread and changes going through review.",
   "author": {
     "name": "HealthAlyst Africa",
